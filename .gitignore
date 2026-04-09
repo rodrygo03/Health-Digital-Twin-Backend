@@ -1,0 +1,4 @@
+.env
+notes.md
+agent/__pycache__/
+agent/venv/
